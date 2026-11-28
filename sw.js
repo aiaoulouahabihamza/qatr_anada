@@ -266,4 +266,3 @@ self.addEventListener("fetch", (event) => {
     return (await network) || new Response("", { status: 504 });
   })());
 });
-
