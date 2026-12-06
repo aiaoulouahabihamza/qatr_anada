@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="../var.css">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../settings.css">
   <script src="../nav.js"></script>
 </head>
 
@@ -34,16 +35,17 @@
 
   <div id="settingsModal" class="modal" onclick="if(event.target===this) closeSettings()">
     <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="sTitle">
-      <h3 id="sTitle">الإعدادات</h3>
+      <div class="st-head"><h3 id="sTitle">الإعدادات</h3><button class="st-x" onclick="closeSettings()" aria-label="إغلاق"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <div class="st-body">
       <div class="setting">
-        <div><b>حجم الخط</b></div>
-        <div class="fs-pills">
+        <div class="st-lab"><span class="st-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 18l5-12 5 12M5.3 14h6.4M15 18l3-7 3 7M16 16h4"/></svg></span><div><b>حجم الخط</b></div></div><div class="fs-pills">
           <button data-fs="small" onclick="setFs('small')">صغير</button>
           <button data-fs="medium" onclick="setFs('medium')">متوسط</button>
           <button data-fs="large" onclick="setFs('large')">كبير</button>
         </div>
       </div>
-      <button class="btn" onclick="closeSettings()">تم</button>
+      </div>
+      <div class="st-foot"><button class="btn" onclick="closeSettings()">تم</button></div>
     </div>
   </div>
 

@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="../var.css">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../settings.css">
   <script src="../nav.js"></script>
 </head>
 
@@ -103,19 +104,17 @@
   <!-- الإعدادات -->
   <div id="settingsModal" class="modal" onclick="if(event.target===this) closeSettings()">
     <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
-      <h3 aria-level="2" id="settingsTitle">الإعدادات</h3>
+      <div class="st-head"><h3 id="settingsTitle">الإعدادات</h3><button class="st-x" onclick="closeSettings()" aria-label="إغلاق"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <div class="st-body">
       <div class="setting">
-        <div>
-          <b>الرواية</b><br>
-          <small class="setting-sub">اختر رواية القراءة</small>
-        </div>
-        <div class="pills">
+        <div class="st-lab"><span class="st-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 5.5v16"/></svg></span><div><b>الرواية</b><small>اختر رواية القراءة</small></div></div><div class="pills">
           <button data-riwaya="hafs" onclick="pickRiwaya('hafs')">حفص</button>
           <button data-riwaya="warsh" onclick="pickRiwaya('warsh')">ورش</button>
           <button data-riwaya="warsh_ma" onclick="pickRiwaya('warsh_ma')">ورش بالرسم المغربي</button>
         </div>
       </div>
-      <button class="btn" onclick="closeSettings()">تم</button>
+      </div>
+      <div class="st-foot"><button class="btn" onclick="closeSettings()">تم</button></div>
     </div>
   </div>
 

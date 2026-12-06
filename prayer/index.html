@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="../var.css">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../settings.css">
   <script src="../nav.js"></script>
 </head>
 
@@ -61,17 +62,19 @@
   </main>
 
   <div id="setModal" class="modal" onclick="if(event.target===this) closeSettings()">
-    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="sTitle" style="max-height:88vh;overflow-y:auto">
-      <h3 id="sTitle">إعدادات الصلاة</h3>
-      <p class="shead">ضبط الدقائق (زيادة أو نقصان)</p>
-      <div id="adjList"></div>
-      <button class="linkbtn" id="resetAdj">إعادة الضبط إلى الصفر</button>
-      <p class="shead">نظام الساعة</p>
-      <div class="pills" id="h12"><button data-h="0">٢٤ ساعة</button><button data-h="1">١٢ ساعة</button></div>
-      <p class="shead">خط العدّاد</p>
-      <div class="pills wrap" id="fontPills"></div>
-      <div class="fprev" id="fontPreview"></div>
-      <button class="btn" onclick="closeSettings()">تم</button>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="sTitle">
+      <div class="st-head"><h3 id="sTitle">إعدادات الصلاة</h3><button class="st-x" onclick="closeSettings()" aria-label="إغلاق"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <div class="st-body">
+        <p class="shead">ضبط الدقائق (زيادة أو نقصان)</p>
+        <div id="adjList"></div>
+        <button class="linkbtn" id="resetAdj">إعادة الضبط إلى الصفر</button>
+        <p class="shead">نظام الساعة</p>
+        <div class="pills" id="h12"><button data-h="0">٢٤ ساعة</button><button data-h="1">١٢ ساعة</button></div>
+        <p class="shead">خط العدّاد</p>
+        <div class="pills wrap" id="fontPills"></div>
+        <div class="fprev" id="fontPreview"></div>
+      </div>
+      <div class="st-foot"><button class="btn" onclick="closeSettings()">تم</button></div>
     </div>
   </div>
 

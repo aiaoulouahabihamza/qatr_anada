@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="../var.css">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../settings.css">
   <script src="../nav.js"></script>
 </head>
 
@@ -50,12 +51,13 @@
 
   <div id="settingsModal" class="modal" onclick="if(event.target===this) closeSettings()">
     <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="sTitle">
-      <h3 id="sTitle">الإعدادات</h3>
+      <div class="st-head"><h3 id="sTitle">الإعدادات</h3><button class="st-x" onclick="closeSettings()" aria-label="إغلاق"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <div class="st-body">
       <div class="setting">
-        <div><b>المظهر</b><br><small class="setting-sub">تبديل الوضع الليلي والنهاري</small></div>
-        <button class="btn" style="padding:8px 16px" onclick="toggleTheme()">تبديل المظهر</button>
+        <div class="st-lab"><span class="st-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4 6.5 6.5 0 0 0 20 14.5z"/></svg></span><div><b>المظهر</b><small>تبديل الوضع الليلي والنهاري</small></div></div><button class="btn" onclick="toggleTheme()">تبديل المظهر</button>
       </div>
-      <button class="btn" style="width:100%;margin-top:14px" onclick="closeSettings()">تم</button>
+      </div>
+      <div class="st-foot"><button class="btn" onclick="closeSettings()">تم</button></div>
     </div>
   </div>
 

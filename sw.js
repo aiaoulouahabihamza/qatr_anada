@@ -5,7 +5,7 @@
    ========================================================================== */
 
 /* زِد رقم الإصدار عند تعديل صفحات HTML أو الصور أو الخطوط ليتحدث الكاش عند المستخدمين */
-const SHELL_CACHE = "qatr-shell-v23";
+const SHELL_CACHE = "qatr-shell-v28";
 const DATA_CACHE = "qatr-data-v7";
 const AUDIO_CACHE = "qatr-audio-v2";
 
@@ -19,6 +19,7 @@ const SHELL_ASSETS = abs([
   "/manifest.webmanifest",
   "/var.css",
   "/style.css",
+  "/settings.css",
   "/nav.js",
   "/main.js",
   "/quran/index.html",

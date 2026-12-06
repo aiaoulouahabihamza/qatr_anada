@@ -11,7 +11,9 @@
   <meta name="apple-mobile-web-app-title" content="قطر الندى">
   <title>قطر الندى — القرآن الكريم والأذكار ومواقيت الصلاة</title>
   <meta name="description" content="منصة إسلامية شاملة تضم المصحف الشريف بروايتي ورش بالرسم المغربي وحفص، التفسير الميسر، الاستماع الصوتي المتزامن، الأذكار اليومية، مواقيت الصلاة والأحاديث النبوية.">
-  <link rel="canonical" href="https://qatrnada.vercel.app/">  <!-- Open Graph / بطاقات المشاركة الاجتماعية -->
+  <link rel="canonical" href="https://qatrnada.vercel.app/">
+  
+  <!-- Open Graph / بطاقات المشاركة الاجتماعية -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="قطر الندى — القرآن الكريم والأذكار ومواقيت الصلاة">
   <meta property="og:description" content="منصة إسلامية شاملة تضم المصحف الشريف بروايتي ورش بالرسم المغربي وحفص، التفسير الميسر، الاستماع الصوتي المتزامن، الأذكار اليومية، مواقيت الصلاة والأحاديث النبوية.">
@@ -54,6 +56,7 @@
   <link rel="preload" as="image" href="assets/img/logo.webp" type="image/webp" fetchpriority="high">
   <link rel="stylesheet" href="var.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="settings.css">
   <script src="nav.js"></script>
 </head>
 
@@ -194,30 +197,24 @@
   <!-- الإعدادات -->
   <div id="settingsModal" class="modal" onclick="if(event.target===this) closeSettings()">
     <div class="modal-content">
-      <h3 aria-level="2">الإعدادات</h3>
+      <div class="st-head"><h3>الإعدادات</h3><button class="st-x" onclick="closeSettings()" aria-label="إغلاق"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <div class="st-body">
       <div class="setting">
-        <div>
-          <b>الرواية</b><br>
-          <small style="color:var(--muted);font-size:12px">اختر رواية القراءة</small>
-        </div>
-        <div class="pills">
+        <div class="st-lab"><span class="st-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 5.5v16"/></svg></span><div><b>الرواية</b><small>اختر رواية القراءة</small></div></div><div class="pills">
           <button class="active" data-riwaya="warsh" onclick="setRiwaya('warsh')">ورش</button>
           <button data-riwaya="hafs" onclick="setRiwaya('hafs')">حفص</button>
           <button data-riwaya="warsh_ma" onclick="setRiwaya('warsh_ma')">ورش بالرسم المغربي</button>
         </div>
       </div>
       <div class="setting">
-        <div>
-          <b>حجم الخط</b><br>
-          <small style="color:var(--muted);font-size:12px">لنص القرآن</small>
-        </div>
-        <div class="pills">
+        <div class="st-lab"><span class="st-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 18l5-12 5 12M5.3 14h6.4M15 18l3-7 3 7M16 16h4"/></svg></span><div><b>حجم الخط</b><small>لنص القرآن</small></div></div><div class="pills">
           <button data-size="small" onclick="setFontSize('small')">صغير</button>
           <button class="active" data-size="medium" onclick="setFontSize('medium')">متوسط</button>
           <button data-size="large" onclick="setFontSize('large')">كبير</button>
         </div>
       </div>
-      <button class="btn" style="width:100%;margin-top:18px" onclick="closeSettings()">تم</button>
+      </div>
+      <div class="st-foot"><button class="btn" onclick="closeSettings()">تم</button></div>
     </div>
   </div>
 
