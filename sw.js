@@ -5,8 +5,8 @@
    ========================================================================== */
 
 /* زِد رقم الإصدار عند تعديل صفحات HTML أو الصور أو الخطوط ليتحدث الكاش عند المستخدمين */
-const SHELL_CACHE = "qatr-shell-v28";
-const DATA_CACHE = "qatr-data-v7";
+const SHELL_CACHE = "qatr-shell-v30";
+const DATA_CACHE = "qatr-data-v8";
 const AUDIO_CACHE = "qatr-audio-v2";
 
 /* مسار المجلد الذي يوجد فيه sw.js: "/" على نطاق رئيسي، و"/اسم-المستودع/" على GitHub Pages */
@@ -100,7 +100,8 @@ const CORE_DATA_ASSETS = abs([
   "/assets/json/duaa.json",
   "/assets/json/arba3un.json",
   "/assets/json/prayer_cities.json",
-  "/assets/json/horaires-2026-11.js"
+  "/assets/json/horaires-2026-11.js",
+  "/assets/json/horaires-2026-12.js"
 ]);
 
 /* عند التثبيت: تحميل الأصول الأساسية والخطوط في الكاش */

@@ -573,3 +573,5 @@
 }
 .ios-steps li { margin-bottom: 6px; list-style-position: inside; }
 
+/* السمة hidden تغلب أي display آخر */
+[hidden] { display: none !important; }

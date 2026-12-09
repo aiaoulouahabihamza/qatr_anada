@@ -1,6 +1,6 @@
 /* =====================================================================
    قطر الندى — settings.css
-   تصميم موحّد لنوافذ الإعدادات في كل الصفحات (ورقة سفلية مع رأس ثابت وزر «تم» ثابت).
+   تصميم موحّد ومدمج لنوافذ الإعدادات في كل الصفحات (ورقة سفلية برأس وتذييل ثابتين).
    يُحمَّل بعد باقي ملفات CSS. النطاق محصور بنوافذ الإعدادات فقط.
    ===================================================================== */
 #settingsModal, #setModal {
@@ -26,140 +26,141 @@
 }
 
 /* ---------- الورقة ---------- */
-#settingsModal .modal-content, #setModal .modal-content .modal-content {
+#settingsModal .modal-content, #setModal .modal-content {
   position: relative;
   display: flex; flex-direction: column;
-  width: 100%; max-width: 520px;
-  max-height: min(90vh, 760px); max-height: min(90dvh, 760px);
+  width: 100%; max-width: 480px;
+  max-height: min(78vh, 600px); max-height: min(78dvh, 600px);
   padding: 0; margin: 0 auto;
   background: var(--s-sheet); color: var(--s-text);
   border: 0; border-top: 3px solid var(--s-gold);
-  border-radius: 28px 28px 0 0;
-  box-shadow: 0 -14px 44px rgba(0, 0, 0, .28);
+  border-radius: 22px 22px 0 0;
+  box-shadow: 0 -10px 34px rgba(0, 0, 0, .26);
   overflow: hidden;
-  transform: translateY(28px);
-  transition: transform .34s cubic-bezier(.2, .8, .2, 1);
+  transform: translateY(24px);
+  transition: transform .3s cubic-bezier(.2, .8, .2, 1);
 }
-#settingsModal.show .modal-content, #setModal.show .modal-content.show .modal-content { transform: none; }
+#settingsModal.show .modal-content, #setModal.show .modal-content { transform: none; }
 @media (min-width: 640px) {
   #settingsModal, #setModal { align-items: center; }
-  #settingsModal .modal-content, #setModal .modal-content .modal-content { border-radius: 24px; border-top-width: 3px; max-height: 86vh; }
+  #settingsModal .modal-content, #setModal .modal-content { border-radius: 20px; max-height: 80vh; }
 }
 
 /* ---------- الرأس ---------- */
 .st-head {
   position: relative; flex: none;
-  display: flex; align-items: center; justify-content: space-between; gap: 12px;
-  padding: 24px 20px 12px;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 20px 16px 8px;
 }
 .st-head::before {
-  content: ""; position: absolute; top: 9px; left: 50%; width: 42px; height: 4px;
+  content: ""; position: absolute; top: 8px; left: 50%; width: 36px; height: 4px;
   border-radius: 2px; background: var(--s-line); transform: translateX(-50%);
 }
 .st-head h3 {
-  margin: 0; font-family: var(--fx-text, "amiri", serif); font-size: 24px; font-weight: 400;
+  margin: 0; font-family: var(--fx-text, "amiri", serif); font-size: 20px; font-weight: 400;
   color: var(--s-text); line-height: 1.3;
 }
 .st-x {
-  flex: none; width: 38px; height: 38px; display: grid; place-items: center;
+  flex: none; width: 32px; height: 32px; display: grid; place-items: center;
   background: var(--s-track); border: 1px solid var(--s-line); border-radius: 50%;
   color: var(--s-muted); cursor: pointer; transition: background .2s, color .2s;
 }
 .st-x:active { background: var(--s-accent-soft); color: var(--s-accent); }
-.st-x svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.st-x svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
 
 /* ---------- المحتوى القابل للتمرير ---------- */
 .st-body {
   flex: 1 1 auto; min-height: 0; overflow-y: auto;
-  padding: 2px 16px 10px;
+  padding: 0 14px 6px;
   overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
 }
 .st-body::-webkit-scrollbar { width: 0; }
 
 /* ---------- بطاقة إعداد ---------- */
 .st-body .setting {
-  display: grid; grid-template-columns: minmax(0, 1fr); justify-content: stretch; align-items: stretch; gap: 14px;
-  margin: 10px 0 0; padding: 16px;
-  background: var(--s-surface); border: 1px solid var(--s-line); border-radius: 20px;
+  display: grid; grid-template-columns: minmax(0, 1fr); justify-content: stretch; align-items: stretch; gap: 10px;
+  margin: 8px 0 0; padding: 12px;
+  background: var(--s-surface); border: 1px solid var(--s-line); border-radius: 16px;
   box-shadow: 0 1px 2px rgba(3, 22, 52, .04);
 }
-.st-lab { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.st-lab { display: flex; align-items: center; gap: 10px; min-width: 0; }
 .st-ic {
-  flex: none; width: 40px; height: 40px; display: grid; place-items: center;
-  border-radius: 13px; background: var(--s-accent-soft); color: var(--s-accent);
+  flex: none; width: 34px; height: 34px; display: grid; place-items: center;
+  border-radius: 11px; background: var(--s-accent-soft); color: var(--s-accent);
 }
-.st-ic svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.st-lab b { display: block; font-size: 16px; font-weight: 600; line-height: 1.35; color: var(--s-text); }
-.st-lab small { display: block; margin-top: 1px; font-size: 12.5px; line-height: 1.5; color: var(--s-muted); }
+.st-ic svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.st-lab b { display: block; font-size: 14.5px; font-weight: 600; line-height: 1.35; color: var(--s-text); }
+.st-lab small { display: block; margin-top: 1px; font-size: 12px; line-height: 1.5; color: var(--s-muted); }
 
 /* ---------- أزرار الاختيار (مقطعية) ---------- */
 .st-body .pills, .st-body .fs-pills {
-  display: flex; flex-wrap: nowrap; justify-content: stretch; gap: 4px;
-  padding: 4px; background: var(--s-track); border: 1px solid var(--s-line); border-radius: 15px;
+  display: flex; flex-wrap: nowrap; justify-content: stretch; gap: 3px;
+  padding: 3px; background: var(--s-track); border: 1px solid var(--s-line); border-radius: 12px;
 }
 .st-body .pills button, .st-body .fs-pills button {
-  flex: 1 1 0; min-width: 0; padding: 10px 6px;
-  border: 0; border-radius: 11px; background: transparent; color: var(--s-muted);
-  font: inherit; font-size: 14px; font-weight: 500; line-height: 1.35; cursor: pointer;
+  flex: 1 1 0; min-width: 0; padding: 8px 4px;
+  border: 0; border-radius: 9px; background: transparent; color: var(--s-muted);
+  font: inherit; font-size: 13px; font-weight: 500; line-height: 1.35; cursor: pointer;
   transition: background .2s, color .2s, box-shadow .2s;
 }
 .st-body .pills button:active, .st-body .fs-pills button:active { transform: scale(.97); }
 .st-body .pills button.active, .st-body .pills button.on, .st-body .fs-pills button.active {
   background: var(--s-accent); color: #fff; font-weight: 600;
-  box-shadow: 0 3px 10px color-mix(in srgb, var(--s-accent) 38%, transparent);
+  box-shadow: 0 2px 7px color-mix(in srgb, var(--s-accent) 36%, transparent);
 }
 .st-body .pills.wrap { flex-wrap: wrap; }
-.st-body .pills.wrap button { flex: 1 1 auto; padding: 9px 12px; }
+.st-body .pills.wrap button { flex: 1 1 auto; padding: 7px 10px; }
 
 /* ---------- أزرار الإجراءات داخل البطاقة ---------- */
 .st-body .setting > .btn {
-  width: 100%; padding: 12px 16px; border-radius: 14px; font-size: 15px; font-weight: 600;
+  width: 100%; padding: 9px 14px; border-radius: 12px; font-size: 14px; font-weight: 600;
   background: transparent; color: var(--s-accent); border: 1.5px solid var(--s-accent); box-shadow: none; cursor: pointer;
 }
 .st-body .setting > .btn:active { background: var(--s-accent-soft); }
 
 /* ---------- التذييل ---------- */
 .st-foot {
-  flex: none; padding: 12px 16px max(16px, env(safe-area-inset-bottom, 0px));
+  flex: none; padding: 8px 14px max(12px, env(safe-area-inset-bottom, 0px));
   background: linear-gradient(to top, var(--s-sheet) 72%, transparent);
 }
 .st-foot .btn {
-  width: 100%; margin: 0; padding: 14px; border: 0; border-radius: 16px;
-  background: var(--s-accent); color: #fff; font-size: 16px; font-weight: 600; cursor: pointer;
-  box-shadow: 0 8px 18px color-mix(in srgb, var(--s-accent) 32%, transparent), inset 0 -2px 0 var(--s-gold);
+  width: 100%; margin: 0; padding: 11px; border: 0; border-radius: 14px;
+  background: var(--s-accent); color: #fff; font-size: 15px; font-weight: 600; cursor: pointer;
+  box-shadow: 0 5px 14px color-mix(in srgb, var(--s-accent) 28%, transparent), inset 0 -2px 0 var(--s-gold);
 }
 .st-foot .btn:active { transform: translateY(1px); }
 
 /* ---------- إعدادات المواقيت ---------- */
 .st-body .shead {
-  display: flex; align-items: center; gap: 8px;
-  margin: 22px 4px 8px; font-size: 13px; font-weight: 600; letter-spacing: .2px; color: var(--s-muted);
+  display: flex; align-items: center; gap: 7px;
+  margin: 16px 4px 6px; font-size: 12.5px; font-weight: 600; letter-spacing: .2px; color: var(--s-muted);
 }
-.st-body .shead:first-child { margin-top: 10px; }
-.st-body .shead::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--s-gold); }
-#adjList { padding: 2px 16px; background: var(--s-surface); border: 1px solid var(--s-line); border-radius: 20px; }
+.st-body .shead:first-child { margin-top: 8px; }
+.st-body .shead::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--s-gold); }
+#adjList { padding: 0 14px; background: var(--s-surface); border: 1px solid var(--s-line); border-radius: 16px; }
 #adjList .setting {
   display: flex; align-items: center; justify-content: space-between; gap: 10px;
-  margin: 0; padding: 11px 0; background: none; border: 0; border-bottom: 1px solid var(--s-line);
+  margin: 0; padding: 8px 0; background: none; border: 0; border-bottom: 1px solid var(--s-line);
   border-radius: 0; box-shadow: none;
 }
 #adjList .setting:last-child { border-bottom: 0; }
-#adjList .setting > span { font-size: 15px; font-weight: 500; color: var(--s-text); }
-#setModal .step { display: flex; align-items: center; gap: 8px; direction: ltr; }
+#adjList .setting > span { font-size: 14px; font-weight: 500; color: var(--s-text); }
+#setModal .step { display: flex; align-items: center; gap: 6px; direction: ltr; }
 #setModal .step button {
-  width: 38px; height: 38px; border-radius: 12px; border: 1px solid var(--s-line);
-  background: var(--s-track); color: var(--s-accent); font-size: 20px; line-height: 1; cursor: pointer;
+  width: 32px; height: 32px; border-radius: 10px; border: 1px solid var(--s-line);
+  background: var(--s-track); color: var(--s-accent); font-size: 18px; line-height: 1; cursor: pointer;
 }
 #setModal .step button:active { background: var(--s-accent-soft); }
-#setModal .step b { min-width: 60px; text-align: center; direction: rtl; font-size: 15px; font-weight: 600; color: var(--s-text); font-variant-numeric: tabular-nums; }
+#setModal .step b { min-width: 52px; text-align: center; direction: rtl; font-size: 14px; font-weight: 600; color: var(--s-text); font-variant-numeric: tabular-nums; }
 #setModal .fprev {
-  margin: 10px 0 0; padding: 16px; text-align: center; font-size: 34px; font-weight: 700; direction: ltr;
-  background: var(--s-surface); border: 1px solid var(--s-line); border-radius: 20px; color: var(--s-accent);
+  margin: 8px 0 0; padding: 10px; text-align: center; font-size: 28px; font-weight: 700; direction: ltr;
+  background: var(--s-surface); border: 1px solid var(--s-line); border-radius: 16px; color: var(--s-accent);
 }
 #setModal .linkbtn {
-  display: inline-flex; align-items: center; gap: 6px; margin: 8px 2px 0; padding: 8px 12px;
-  border: 0; border-radius: 12px; background: var(--s-accent-soft); color: var(--s-accent);
-  font: inherit; font-size: 13px; font-weight: 600; text-decoration: none; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 6px; margin: 7px 2px 0; padding: 7px 11px;
+  border: 0; border-radius: 10px; background: var(--s-accent-soft); color: var(--s-accent);
+  font: inherit; font-size: 12.5px; font-weight: 600; text-decoration: none; cursor: pointer;
 }
 #setModal .linkbtn:active { filter: brightness(.95); }
-#setModal .psrc { padding: 8px 4px 0; font-size: 13px; line-height: 1.7; color: var(--s-muted); }
+#setModal .psrc { padding: 6px 4px 0; font-size: 12.5px; line-height: 1.7; color: var(--s-muted); }
+.st-card { padding: 0 14px; background: var(--s-surface); border: 1px solid var(--s-line); border-radius: 16px; }

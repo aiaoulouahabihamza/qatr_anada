@@ -28,7 +28,7 @@
   /* الجداول الشهرية الرسمية: assets/json/horaires-YYYY-MM.js (تُضاف شهرًا بشهر) */
   /* الأشهر التي لها جدول رسمي مرفوع (اتركها فارغة = حساب فقط بلا أي طلب شبكة إضافي).
      لإضافة شهر: ضع ملفه في assets/json ثم أضف مفتاحه هنا مثل "2026-12". */
-  const OFFICIAL = ["2026-11"];
+  const OFFICIAL = ["2026-11", "2026-12"];
   const months = {};
   window.HORAIRES_MOIS = window.HORAIRES_MOIS || [];
   function loadMonth(y, m) {
