@@ -1,83 +1,88 @@
-/* قطر الندى — prayer/style.css (يُحمَّل بعد ../var.css و ../style.css) */
+/* ==========================================================================
+   غيث — prayer/style.css (يُحمَّل بعد ../var.css و ../style.css)
+   ========================================================================== */
 .pindex .content { max-width: 560px; margin-inline: auto; }
 .pindex .header-top { margin-bottom: 14px; }
-.citybtn { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; border-radius: 12px; background: rgba(255,255,255,.12); color: #fff; font: 700 14px "tajawal","almarai",sans-serif; max-width: 100%; }
+.citybtn { display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 14px; border-radius: 13px; background: rgba(250,248,244,.14); border: 1px solid rgba(226,162,122,.26); color: #FAF8F4; font: 700 14px "tajawal","almarai",sans-serif; max-width: 100%; }
 .citybtn svg { width: 18px; height: 18px; stroke: var(--gold); flex-shrink: 0; }
 .citybtn span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.citybtn:active { background: rgba(250,248,244,.22); }
 
-.pnext { background: var(--accent); color: #fff; border-radius: 20px; padding: 20px 18px; text-align: center; margin-bottom: 14px; }
-.pnext small { display: block; font-size: 13px; opacity: .85; }
-.pnext b { display: block; font-size: 26px; margin: 4px 0 2px; font-weight: 700; }
-.pnext .count { font: 700 34px var(--cfont,"tajawal"),sans-serif; letter-spacing: 1px; direction: ltr; color: var(--gold); }
+.pnext {
+  position: relative;
+  background: linear-gradient(135deg, #264348 0%, #1C3236 100%);
+  color: #FAF8F4;
+  border: 1px solid rgba(226, 162, 122, .45);
+  border-radius: 22px;
+  padding: 22px 18px 20px;
+  text-align: center;
+  margin-bottom: 14px;
+  box-shadow: 0 14px 28px -14px rgba(22, 37, 40, .42);
+}
+.pnext small { display: block; font-size: 13px; color: var(--mist); letter-spacing: .3px; }
+.pnext b { display: block; font-size: 28px; line-height: 1.4; margin: 2px 0 4px; font-weight: 700; }
+.pnext .count { font: 700 34px var(--cfont,"tajawal"),sans-serif; letter-spacing: 1px; direction: ltr; color: var(--peach); font-variant-numeric: tabular-nums; line-height: 1.2; }
 
-.pdate { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+.pdate { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 14px; }
 .pdate .mid { flex: 1; text-align: center; line-height: 1.6; }
 .pdate .mid b { display: block; font-size: 15px; color: var(--text); }
 .pdate .mid small { font-size: 12px; color: var(--muted); }
-.pdate button { width: 40px; height: 40px; border-radius: 12px; background: var(--card); border: 1px solid var(--border); display: grid; place-items: center; }
+#dayHijri { direction: rtl; unicode-bidi: isolate; display: block; }
+.pdate button { width: 42px; height: 42px; border-radius: 13px; background: var(--card); border: 1px solid var(--border); display: grid; place-items: center; transition: background .15s; }
 .pdate button svg { width: 18px; height: 18px; stroke: var(--primary); }
+.pdate button:active { background: var(--tint); }
 .pdate button:disabled { opacity: .35; }
 
-.prow { display: flex; align-items: center; gap: 14px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 14px 16px; margin-bottom: 10px; }
-.prow .nm { flex: 1; font-size: 16px; font-weight: 700; color: var(--primary); }
-.prow .nm em { font-style: normal; font-size: 11px; font-weight: 400; background: var(--accent); color: #fff; border-radius: 10px; padding: 2px 8px; margin-inline-start: 8px; }
-.prow .tm { font: 700 20px "tajawal","almarai",sans-serif; direction: ltr; color: var(--text); }
+.prow {
+  position: relative;
+  display: flex; align-items: center; gap: 14px;
+  min-height: 58px; padding: 0 18px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.prow .nm { flex: 1; display: flex; align-items: center; font-size: 16px; font-weight: 700; color: var(--primary); line-height: 1; padding-top: 2px; }
+.prow .nm em { font-style: normal; font-size: 11px; font-weight: 600; background: var(--terracotta); color: #FAF8F4; border-radius: 999px; padding: 2px 9px; margin-inline-start: 8px; line-height: 1.5; }
+.prow .tm { font: 700 20px "tajawal","almarai",sans-serif; direction: ltr; color: var(--text); font-variant-numeric: tabular-nums; letter-spacing: .5px; line-height: 1; padding-top: 2px; }
+.prow .tm small { font-size: 12px; font-weight: 400; margin-inline-start: 4px; }
 .prow.sun .nm { color: var(--muted); font-weight: 400; }
 .prow.sun .tm { color: var(--muted); font-size: 17px; }
-.prow.next { border-color: var(--accent); background: var(--tint); }
-.psrc { text-align: center; font-size: 12px; color: var(--muted); padding: 6px 0 24px; }
+.prow.past .nm, .prow.past .tm { opacity: .52; }
+.prow.next { background: var(--tint-warm); border-color: var(--terracotta); box-shadow: 0 8px 20px -12px rgba(200, 118, 75, .38); }
+.prow.next::before { content: ""; position: absolute; inset-block: 0; inset-inline-start: 0; width: 5px; background: var(--terracotta); }
+.prow.next .tm { color: var(--gold-ink); }
+
+.psrc { text-align: center; font-size: 12px; color: var(--muted); padding: 8px 12px 28px; line-height: 1.7; }
 .cities { max-height: 52vh; overflow-y: auto; margin: 10px 0 16px; }
 .cities button { display: block; width: 100%; text-align: right; padding: 12px 6px; border-bottom: 1px solid var(--border); font-size: 15px; color: var(--text); }
-.cities button.on { color: var(--accent); font-weight: 700; }
-.csearch { width: 100%; height: 42px; padding: 0 12px; border: 1px solid var(--border); border-radius: 12px; font: 400 14px "tajawal","almarai",sans-serif; background: var(--paper, #fff); }
-
-/* تحسينات التصميم */
-.pnext { position: relative; padding: 22px 18px 20px; box-shadow: 0 10px 24px rgba(3,54,73,.22); }
-.pnext small { letter-spacing: .3px; }
-.pnext b { font-size: 28px; line-height: 1.4; margin: 2px 0 4px; }
-.pnext .count { font-variant-numeric: tabular-nums; line-height: 1.2; }
-#dayHijri { direction: rtl; unicode-bidi: isolate; display: block; }
-.pdate { margin-bottom: 14px; }
-.pdate button { transition: background .15s; }
-.pdate button:active { background: var(--sage); }
-.prow { position: relative; min-height: 58px; padding: 0 18px; overflow: hidden; box-shadow: 0 1px 0 rgba(0,0,0,.02); }
-.prow .nm, .prow .tm { line-height: 1; padding-top: 2px; }
-.prow .tm { font-variant-numeric: tabular-nums; letter-spacing: .5px; }
-.prow .nm { display: flex; align-items: center; }
-.prow.past .nm, .prow.past .tm { opacity: .5; }
-.prow.next { background: var(--tint); border-color: var(--accent); box-shadow: 0 4px 14px rgba(3,54,73,.12); }
-.prow.next::before { content: ""; position: absolute; inset-block: 0; inset-inline-start: 0; width: 5px; background: var(--accent); }
-.prow.next .tm { color: var(--accent); }
-.prow .nm em { line-height: 1.5; padding-top: 1px; }
-.psrc { padding: 8px 12px 28px; line-height: 1.7; }
-.citybtn:active { background: rgba(255,255,255,.2); }
+.cities button.on { color: var(--terracotta); font-weight: 700; }
+.csearch { width: 100%; height: 42px; padding: 0 12px; border: 1px solid var(--border); border-radius: 12px; font: 400 14px "tajawal","almarai",sans-serif; background: var(--surface); }
 
 /* الإعدادات */
-.prow .tm small { font-size: 12px; font-weight: 400; margin-inline-start: 4px; }
 .shead { font-size: 13px; color: var(--muted); margin: 16px 0 6px; }
 .step { display: flex; align-items: center; gap: 10px; direction: ltr; }
 .step button { width: 34px; height: 34px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); font-size: 20px; line-height: 1; color: var(--primary); }
-.step button:active { background: var(--sage); }
+.step button:active { background: var(--tint); }
 .step b { min-width: 46px; text-align: center; direction: rtl; font-size: 14px; font-variant-numeric: tabular-nums; }
 .pills.wrap { flex-wrap: wrap; }
-.pills button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.pills button.on { background: var(--deep); color: #FAF8F4; border-color: var(--deep); }
 .linkbtn { color: var(--primary); font-size: 13px; padding: 10px 0 0; text-decoration: underline; }
-.fprev { text-align: center; font-size: 30px; font-weight: 700; color: var(--gold); direction: ltr; margin: 14px 0 6px; font-family: var(--cfont, "tajawal"), sans-serif; }
-.pnext { background: var(--primary); border: 1px solid color-mix(in srgb, var(--gold) 60%, transparent); }
+.fprev { text-align: center; font-size: 30px; font-weight: 700; color: var(--terracotta); direction: ltr; margin: 14px 0 6px; font-family: var(--cfont, "tajawal"), sans-serif; }
 
-/* ===== الوضع الليلي لقسم مواقيت الصلاة (الرمادي الفحمي المحايد) ===== */
-:root[data-theme="dark"] .pnext { background: #1B1E23; border-color: #2A2F37; box-shadow: 0 8px 20px rgba(0, 0, 0, .45); color: #E6E2D8; }
-:root[data-theme="dark"] .pnext small { color: #9BA1A6; opacity: 1; }
+/* ===== الوضع الليلي لقسم مواقيت الصلاة (#162528 / #264348 / #E2A27A) ===== */
+:root[data-theme="dark"] .pnext { background: #264348; border-color: rgba(226, 162, 122, .4); box-shadow: 0 12px 26px rgba(0, 0, 0, .45); color: #FAF8F4; }
+:root[data-theme="dark"] .pnext small { color: #9EB0AD; opacity: 1; }
 :root[data-theme="dark"] .pnext .count,
-:root[data-theme="dark"] .fprev { color: #4F8A82; }
-:root[data-theme="dark"] .prow { background: #1B1E23; border-color: #2A2F37; min-height: 52px; margin-bottom: 8px; }
-:root[data-theme="dark"] .prow.next { background: #22262D; border-color: #4F8A82; box-shadow: 0 4px 14px rgba(0, 0, 0, .35); }
-:root[data-theme="dark"] .prow.next::before { background: #4F8A82; }
-:root[data-theme="dark"] .prow.next .tm { color: #4F8A82; }
-:root[data-theme="dark"] .prow .nm em { background: #4F8A82; color: #ffffff; }
-:root[data-theme="dark"] .pdate button { background: #1B1E23; border-color: #2A2F37; }
-:root[data-theme="dark"] .pills button { background: #121417; color: #9BA1A6; border-color: #2A2F37; }
-:root[data-theme="dark"] .pills button.on { background: #4F8A82; color: #ffffff; border-color: #4F8A82; }
-:root[data-theme="dark"] .step button { background: #121417; color: #E6E2D8; border-color: #2A2F37; }
-
-
+:root[data-theme="dark"] .fprev { color: #E2A27A; }
+:root[data-theme="dark"] .prow { background: #264348; border-color: rgba(158, 176, 173, .22); min-height: 54px; margin-bottom: 8px; }
+:root[data-theme="dark"] .prow.next { background: #1D3539; border-color: #E2A27A; box-shadow: 0 6px 18px rgba(0, 0, 0, .35); }
+:root[data-theme="dark"] .prow.next::before { background: #E2A27A; }
+:root[data-theme="dark"] .prow.next .tm { color: #E2A27A; }
+:root[data-theme="dark"] .prow .nm em { background: #E2A27A; color: #162528; }
+:root[data-theme="dark"] .pdate button { background: #264348; border-color: rgba(158, 176, 173, .24); }
+:root[data-theme="dark"] .pills button { background: #162528; color: #9EB0AD; border-color: rgba(158, 176, 173, .24); }
+:root[data-theme="dark"] .pills button.on { background: #E2A27A; color: #162528; border-color: #E2A27A; }
+:root[data-theme="dark"] .step button { background: #1C3236; color: #FAF8F4; border-color: rgba(158, 176, 173, .24); }

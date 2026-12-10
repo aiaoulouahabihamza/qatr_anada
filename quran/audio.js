@@ -1,5 +1,5 @@
 /* ==========================================================================
-   قطر الندى — quran/audio.js : مشغّل الآيات (mp3quran) مع تتبع دقيق للآيات
+   غيث — quran/audio.js : مشغّل الآيات (mp3quran) مع تتبع دقيق للآيات
    ========================================================================== */
 (function () {
   "use strict";
@@ -7,7 +7,7 @@
   const REWAYA = { hafs: 1, warsh: 2, warsh_ma: 2 };
   const REWAYA_TEXT = { 1: "حفص", 2: "ورش" };
   const DAY = 864e5, REC_TTL = 14 * DAY;
-  const CACHE = "qatr-audio-v2", MAX_FILES = 5, MAX_BYTES = 45e6;
+  const CACHE = "ghaith-audio-v1", MAX_FILES = 5, MAX_BYTES = 45e6;
   const A = (window.QAudio = {});
   const audio = new Audio();
   audio.preload = "auto";
@@ -406,7 +406,7 @@
   A.media = function () {
     if (!("mediaSession" in navigator) || !st) return;
     try {
-      navigator.mediaSession.metadata = new MediaMetadata({ title: "سورة " + st.sname, artist: st.reciter.name, album: "قطر الندى" });
+      navigator.mediaSession.metadata = new MediaMetadata({ title: "سورة " + st.sname, artist: st.reciter.name, album: "غيث" });
       navigator.mediaSession.setActionHandler("play", A.toggle);
       navigator.mediaSession.setActionHandler("pause", A.toggle);
       navigator.mediaSession.setActionHandler("nexttrack", () => A.step(1));

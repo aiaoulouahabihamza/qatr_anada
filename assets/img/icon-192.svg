@@ -1,19 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="قطر الندى">
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="غيث">
   <defs>
     <linearGradient id="bg192" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#031634"/>
-      <stop offset="100%" stop-color="#033649"/>
+      <stop offset="0%" stop-color="#1B3236"/>
+      <stop offset="100%" stop-color="#264348"/>
+    </linearGradient>
+    <linearGradient id="warm192" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2A27A"/>
+      <stop offset="100%" stop-color="#C8764B"/>
     </linearGradient>
     <mask id="cres192">
       <rect width="192" height="192" fill="#fff"/>
-      <circle cx="107" cy="118" r="21" fill="#000"/>
+      <circle cx="107" cy="118" r="20" fill="#000"/>
     </mask>
   </defs>
-  <rect width="192" height="192" rx="40" fill="url(#bg192)"/>
-  <path d="M40 166V88Q40 44 96 20Q152 44 152 88V166" fill="none" stroke="#CDB380" stroke-width="5.5" stroke-linecap="round"/>
-  <path d="M54 166V90Q54 55 96 36Q138 55 138 90V166" fill="none" stroke="#036564" stroke-width="3.5" stroke-linecap="round"/>
-  <path d="M96 58C96 58 69 91 69 119a27 27 0 0 0 54 0C123 91 96 58 96 58z" fill="#E8DDCB"/>
-  <circle cx="96" cy="118" r="17" fill="#033649" mask="url(#cres192)"/>
-  <path d="M116 64l3 6.5 6.5 3-6.5 3-3 6.5-3-6.5-6.5-3 6.5-3z" fill="#CDB380"/>
-  <path d="M28 166h136" stroke="#CDB380" stroke-width="5" stroke-linecap="round"/>
+  <rect width="192" height="192" rx="42" fill="url(#bg192)"/>
+  <path d="M40 164V88Q40 44 96 20Q152 44 152 88V164" fill="none" stroke="url(#warm192)" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M54 164V90Q54 55 96 36Q138 55 138 90V164" fill="none" stroke="#5E7C80" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M96 58C96 58 69 91 69 118a27 27 0 0 0 54 0C123 91 96 58 96 58z" fill="#EFE6D5"/>
+  <circle cx="96" cy="118" r="16.5" fill="#C8764B" mask="url(#cres192)"/>
+  <path d="M118 64l3 6.5 6.5 3-6.5 3-3 6.5-3-6.5-6.5-3 6.5-3z" fill="#E2A27A"/>
+  <path d="M30 164h132" stroke="#E2A27A" stroke-width="5" stroke-linecap="round"/>
 </svg>

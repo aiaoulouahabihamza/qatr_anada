@@ -1,4 +1,4 @@
-/* قطر الندى — adkar/core.js : البيانات والتخزين المشتركان */
+/* غيث — duaa/core.js : البيانات والتخزين المشتركان */
 (function () {
   "use strict";
   const A = (window.A = {});

@@ -1,8 +1,8 @@
 {
-  "name": "qatr-al-nada",
+  "name": "ghaith",
   "version": "1.0.0",
   "private": true,
-  "description": "قطر الندى — القرآن الكريم ومواقيت الصلاة والأذكار والأربعون النووية والأدعية",
+  "description": "غيث — القرآن الكريم ومواقيت الصلاة والأذكار والأربعون النووية والأدعية",
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy"

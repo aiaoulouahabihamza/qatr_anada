@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "قطر الندى",
-  "short_name": "قطر الندى",
+  "name": "غيث",
+  "short_name": "غيث",
   "description": "منصة إسلامية شاملة: القرآن الكريم بروايتي ورش بالرسم المغربي وحفص، التفسير الميسر، الاستماع الصوتي المتزامن، الأذكار اليومية، الأربعون النووية، الأدعية ومواقيت الصلاة.",
   "lang": "ar",
   "dir": "rtl",
@@ -9,8 +9,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "theme_color": "#033649",
-  "background_color": "#E8DDCB",
+  "theme_color": "#264348",
+  "background_color": "#FAF8F4",
   "categories": [
     "books",
     "education",

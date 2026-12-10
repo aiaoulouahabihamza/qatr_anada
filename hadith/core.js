@@ -1,4 +1,4 @@
-/* قطر الندى — hadith/core.js : البيانات والتنظيف المشترك */
+/* غيث — hadith/core.js : البيانات والتنظيف المشترك */
 (function () {
   "use strict";
   const H = (window.H = {});

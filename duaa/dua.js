@@ -1,4 +1,4 @@
-/* قطر الندى — duaa/dua.js : عرض أدعية باب واحد */
+/* غيث — duaa/dua.js : عرض أدعية باب واحد */
 (function () {
   "use strict";
   const listEl = document.getElementById("alist");
@@ -48,7 +48,7 @@
 
   A.load().then(d => {
     cat = d.find(x => x.id === id) || d[0];
-    document.title = cat.category + " — قطر الندى";
+    document.title = cat.category + " — غيث";
     document.getElementById("barTitle").textContent = cat.category;
     document.getElementById("barSub").textContent = A.ar(cat.duaa.length) + " دعاء";
     listEl.innerHTML = cat.duaa.map(cardHTML).join("");

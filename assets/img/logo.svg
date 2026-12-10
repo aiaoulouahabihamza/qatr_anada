@@ -1,13 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="غيث">
   <defs>
-    <mask id="cres"><rect width="512" height="512" fill="#fff"/><circle cx="286" cy="318" r="62" fill="#000"/></mask>
+    <linearGradient id="archG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#264348"/>
+      <stop offset="100%" stop-color="#1B3236"/>
+    </linearGradient>
+    <linearGradient id="warmG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2A27A"/>
+      <stop offset="100%" stop-color="#C8764B"/>
+    </linearGradient>
+    <mask id="cresG">
+      <rect width="512" height="512" fill="#fff"/>
+      <circle cx="284" cy="312" r="56" fill="#000"/>
+    </mask>
   </defs>
-  <!-- المحراب -->
-  <path d="M96 470V230Q96 110 256 40Q416 110 416 230V470" fill="none" stroke="#E5B73B" stroke-width="14" stroke-linecap="round"/>
-  <path d="M136 470V236Q136 140 256 84Q376 140 376 236V470" fill="none" stroke="#A8C0BB" stroke-width="8" stroke-linecap="round"/>
-  <!-- قطرة الندى -->
-  <path d="M256 150C256 150 182 238 182 316a74 74 0 0 0 148 0C330 238 256 150 256 150z" fill="#2A3439"/>
-  <circle cx="256" cy="318" r="50" fill="#E5B73B" mask="url(#cres)"/>
-  <path d="M232 200l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#E5B73B" transform="translate(60 -10) scale(.9)"/>
-  <path d="M60 470h392" stroke="#2A3439" stroke-width="14" stroke-linecap="round"/>
+  <!-- النجمة الثمانية (ربع الحزب) -->
+  <g transform="translate(256 256)">
+    <rect x="-152" y="-152" width="304" height="304" rx="22" fill="none" stroke="url(#warmG)" stroke-width="16"/>
+    <rect x="-152" y="-152" width="304" height="304" rx="22" fill="none" stroke="url(#warmG)" stroke-width="16" transform="rotate(45)"/>
+    <rect x="-132" y="-132" width="264" height="264" rx="18" fill="url(#archG)" stroke="#5E7C80" stroke-width="6"/>
+    <rect x="-132" y="-132" width="264" height="264" rx="18" fill="url(#archG)" stroke="#5E7C80" stroke-width="6" transform="rotate(45)"/>
+  </g>
+  <!-- المحراب الداخلي -->
+  <path d="M168 370V242Q168 174 256 136Q344 174 344 242V370" fill="none" stroke="#E2A27A" stroke-width="8" stroke-linecap="round"/>
+  <!-- قطرة الغيث -->
+  <path d="M256 164C256 164 190 242 190 308a66 66 0 0 0 132 0C322 242 256 164 256 164z" fill="#EFE6D5"/>
+  <!-- الهلال داخل القطرة -->
+  <circle cx="256" cy="312" r="44" fill="#C8764B" mask="url(#cresG)"/>
+  <!-- النجمة -->
+  <path d="M322 180l7 15 15 7-15 7-7 15-7-15-15-7 15-7z" fill="#E2A27A"/>
 </svg>

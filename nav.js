@@ -1,5 +1,5 @@
 /* ==========================================================================
-   قطر الندى — nav.js : المظهر الليلي، التنقّل الهرمي، وخصائص PWA والعمل دون نت
+   غيث — nav.js : المظهر الليلي، التنقّل الهرمي، وخصائص PWA والعمل دون نت
    ========================================================================== */
 (function () {
   var root = document.documentElement, KEY = "theme";
@@ -7,7 +7,7 @@
   function apply(t) {
     root.setAttribute("data-theme", t);
     var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute("content", t === "dark" ? "#121417" : "#033649");
+    if (m) m.setAttribute("content", t === "dark" ? "#162528" : "#264348");
   }
   var t = get() || (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
   apply(t);
@@ -17,7 +17,7 @@
     apply(n);
     var b = document.getElementById("themeBtn");
     if (b) b.setAttribute("aria-pressed", n === "dark");
-    document.dispatchEvent(new CustomEvent("qatr-theme", { detail: n }));
+    document.dispatchEvent(new CustomEvent("ghaith-theme", { detail: n }));
   };
 
   /* تنظيف الأقواس: ﴿{...}﴾ و {…} و ((…)) و ( ) الفارغة وتوازن ﴿ ﴾ */
@@ -86,7 +86,7 @@
     try { target = new URL(url, location.href).href; } catch (e) { target = url; }
     navigating = true;
     clearTimeout(layerTimer);
-    try { sessionStorage.setItem("qatrNav", "1"); } catch (e) { /* لا شيء */ }
+    try { sessionStorage.setItem("ghaithNav", "1"); } catch (e) { /* لا شيء */ }
 
     var layers = openLayers();
     if (layers.length) {
@@ -122,7 +122,7 @@
     if (isHome) return false;
     var hasInAppRef = document.referrer && document.referrer.indexOf(ROOT_URL) === 0;
     var hasNav = false;
-    try { hasNav = sessionStorage.getItem("qatrNav") === "1"; } catch (e) { /* لا شيء */ }
+    try { hasNav = sessionStorage.getItem("ghaithNav") === "1"; } catch (e) { /* لا شيء */ }
     if (hasInAppRef && hasNav && hist.length > 1) return false;
     return true;
   }
@@ -187,7 +187,7 @@
     }
     if (!isHome && stateVal() === "base" && parent) {
       navigating = true;
-      try { sessionStorage.setItem("qatrNav", "1"); } catch (e) { /* لا شيء */ }
+      try { sessionStorage.setItem("ghaithNav", "1"); } catch (e) { /* لا شيء */ }
       location.replace(parent);
     }
   });
@@ -223,7 +223,7 @@
     e.preventDefault();
     deferredPrompt = e;
     syncInstallButtons();
-    document.dispatchEvent(new CustomEvent("qatr-pwa-ready"));
+    document.dispatchEvent(new CustomEvent("ghaith-pwa-ready"));
   });
   window.addEventListener("appinstalled", function () {
     deferredPrompt = null;
@@ -248,7 +248,7 @@
     return true;
   }
 
-  window.QatrPWA = {
+  window.GhaithPWA = {
     isStandalone: isStandalone,
     isIOS: isIOS,
     canInstall: function () { return !isStandalone(); },

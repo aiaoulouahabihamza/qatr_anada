@@ -1,5 +1,5 @@
 /* ==========================================================================
-   قطر الندى — quran/page.js
+   غيث — quran/page.js
    صفحة عرض المصحف: صفحات تُسحب يمينًا ويسارًا بلا أزرار، وسطور موزّعة
    كما في المصحف المطبوع.
    ========================================================================== */
@@ -280,7 +280,7 @@
     const wd = Math.ceil(x.measureText(code).width) + px;
     c.width = wd; c.height = Math.ceil(px * 2.4);
     x.font = px + 'px "surah-names"';
-    x.fillStyle = getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() || "#1E4D3A";
+    x.fillStyle = getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() || "#264348";
     x.textAlign = "center"; x.textBaseline = "alphabetic";
     x.fillText(code, wd / 2, px * 1.5);
     const d = x.getImageData(0, 0, c.width, c.height).data;
@@ -1056,7 +1056,7 @@
   }
 
   /* ---------- تغيّر السمة ---------- */
-  document.addEventListener("qatr-theme", () => {
+  document.addEventListener("ghaith-theme", () => {
     nameCache.clear();
     epoch++; html.clear(); rendering.clear();
     Array.prototype.forEach.call(pager.children, s => { s.innerHTML = ""; s.dataset.done = ""; s.classList.remove("ready"); });

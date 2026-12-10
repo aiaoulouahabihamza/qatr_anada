@@ -1,4 +1,4 @@
-/* قطر الندى — قائمة العلامات المرجعية */
+/* غيث — قائمة العلامات المرجعية */
 (function () {
   "use strict";
   const listEl = document.getElementById("list");

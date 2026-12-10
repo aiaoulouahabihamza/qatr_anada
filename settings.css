@@ -1,28 +1,36 @@
 /* =====================================================================
-   قطر الندى — settings.css
+   غيث — settings.css
    تصميم موحّد ومدمج لنوافذ الإعدادات في كل الصفحات (ورقة سفلية برأس وتذييل ثابتين).
-   يُحمَّل بعد باقي ملفات CSS. النطاق محصور بنوافذ الإعدادات فقط.
    ===================================================================== */
 #settingsModal, #setModal {
-  --s-sheet: #FBF8F2;
-  --s-surface: #FFFFFF;
-  --s-track: color-mix(in srgb, var(--cream, #E8DDCB) 50%, #fff);
-  --s-line: color-mix(in srgb, var(--sand, #CDB380) 42%, #fff);
-  --s-text: var(--navy, #031634);
-  --s-muted: color-mix(in srgb, var(--navy, #031634) 58%, #fff);
-  --s-accent: var(--teal, #036564);
-  --s-accent-soft: color-mix(in srgb, var(--teal, #036564) 11%, #fff);
-  --s-gold: var(--sand, #CDB380);
-  --s-ok: #2E8B57; --s-bad: #C0392B; --s-warn: #B8860B;
-  background: rgba(3, 22, 52, .46);
-  -webkit-backdrop-filter: blur(3px);
-  backdrop-filter: blur(3px);
+  --s-sheet: var(--cream, #FAF8F4);
+  --s-surface: var(--sand, #EFE6D5);
+  --s-track: color-mix(in srgb, var(--mist, #9EB0AD) 20%, var(--cream, #FAF8F4));
+  --s-line: color-mix(in srgb, var(--mist, #9EB0AD) 42%, var(--sand, #EFE6D5));
+  --s-text: var(--deep, #264348);
+  --s-muted: var(--slate, #5E7C80);
+  --s-accent: var(--deep, #264348);
+  --s-accent-soft: color-mix(in srgb, var(--peach, #E2A27A) 22%, var(--cream, #FAF8F4));
+  --s-gold: var(--terracotta, #C8764B);
+  --s-btn-text: #FAF8F4;
+  --s-ok: #3B7A57; --s-bad: #C8764B; --s-warn: #B8793A;
+  background: rgba(22, 37, 40, .48);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
 }
 :root[data-theme="dark"] #settingsModal, :root[data-theme="dark"] #setModal {
-  --s-sheet: #1B1E23; --s-surface: #22262D; --s-track: #121417; --s-line: #2A2F37;
-  --s-text: #E6E2D8; --s-muted: #9BA1A6; --s-accent: #4F8A82; --s-accent-soft: rgba(79, 138, 130, .18);
-  --s-ok: #5DBB87; --s-bad: #E0685A; --s-warn: #D4A94A;
-  background: rgba(0, 0, 0, .62);
+  --s-sheet: #162528;
+  --s-surface: #264348;
+  --s-track: #1C3236;
+  --s-line: rgba(158, 176, 173, .24);
+  --s-text: #FAF8F4;
+  --s-muted: #9EB0AD;
+  --s-accent: #E2A27A;
+  --s-accent-soft: rgba(226, 162, 122, .16);
+  --s-gold: #E2A27A;
+  --s-btn-text: #162528;
+  --s-ok: #68B88E; --s-bad: #E2A27A; --s-warn: #E2A27A;
+  background: rgba(10, 18, 20, .68);
 }
 
 /* ---------- الورقة ---------- */
@@ -34,8 +42,8 @@
   padding: 0; margin: 0 auto;
   background: var(--s-sheet); color: var(--s-text);
   border: 0; border-top: 3px solid var(--s-gold);
-  border-radius: 22px 22px 0 0;
-  box-shadow: 0 -10px 34px rgba(0, 0, 0, .26);
+  border-radius: 24px 24px 0 0;
+  box-shadow: 0 -10px 36px rgba(22, 37, 40, .28);
   overflow: hidden;
   transform: translateY(24px);
   transition: transform .3s cubic-bezier(.2, .8, .2, 1);
@@ -43,7 +51,7 @@
 #settingsModal.show .modal-content, #setModal.show .modal-content { transform: none; }
 @media (min-width: 640px) {
   #settingsModal, #setModal { align-items: center; }
-  #settingsModal .modal-content, #setModal .modal-content { border-radius: 20px; max-height: 80vh; }
+  #settingsModal .modal-content, #setModal .modal-content { border-radius: 22px; max-height: 80vh; }
 }
 
 /* ---------- الرأس ---------- */
@@ -53,7 +61,7 @@
   padding: 20px 16px 8px;
 }
 .st-head::before {
-  content: ""; position: absolute; top: 8px; left: 50%; width: 36px; height: 4px;
+  content: ""; position: absolute; top: 8px; left: 50%; width: 38px; height: 4px;
   border-radius: 2px; background: var(--s-line); transform: translateX(-50%);
 }
 .st-head h3 {
@@ -81,21 +89,21 @@
   display: grid; grid-template-columns: minmax(0, 1fr); justify-content: stretch; align-items: stretch; gap: 10px;
   margin: 8px 0 0; padding: 12px;
   background: var(--s-surface); border: 1px solid var(--s-line); border-radius: 16px;
-  box-shadow: 0 1px 2px rgba(3, 22, 52, .04);
+  box-shadow: 0 1px 2px rgba(38, 67, 72, .05);
 }
 .st-lab { display: flex; align-items: center; gap: 10px; min-width: 0; }
 .st-ic {
-  flex: none; width: 34px; height: 34px; display: grid; place-items: center;
-  border-radius: 11px; background: var(--s-accent-soft); color: var(--s-accent);
+  flex: none; width: 36px; height: 36px; display: grid; place-items: center;
+  border-radius: 11px; background: var(--s-accent-soft); color: var(--s-gold);
 }
 .st-ic svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .st-lab b { display: block; font-size: 14.5px; font-weight: 600; line-height: 1.35; color: var(--s-text); }
 .st-lab small { display: block; margin-top: 1px; font-size: 12px; line-height: 1.5; color: var(--s-muted); }
 
-/* ---------- أزرار الاختيار (مقطعية) ---------- */
+/* ---------- أزرار الاختيار ---------- */
 .st-body .pills, .st-body .fs-pills {
-  display: flex; flex-wrap: nowrap; justify-content: stretch; gap: 3px;
-  padding: 3px; background: var(--s-track); border: 1px solid var(--s-line); border-radius: 12px;
+  display: flex; flex-wrap: nowrap; justify-content: stretch; gap: 4px;
+  padding: 4px; background: var(--s-track); border: 1px solid var(--s-line); border-radius: 12px;
 }
 .st-body .pills button, .st-body .fs-pills button {
   flex: 1 1 0; min-width: 0; padding: 8px 4px;
@@ -105,8 +113,8 @@
 }
 .st-body .pills button:active, .st-body .fs-pills button:active { transform: scale(.97); }
 .st-body .pills button.active, .st-body .pills button.on, .st-body .fs-pills button.active {
-  background: var(--s-accent); color: #fff; font-weight: 600;
-  box-shadow: 0 2px 7px color-mix(in srgb, var(--s-accent) 36%, transparent);
+  background: var(--s-accent); color: var(--s-btn-text); font-weight: 600;
+  box-shadow: 0 2px 7px color-mix(in srgb, var(--s-accent) 32%, transparent);
 }
 .st-body .pills.wrap { flex-wrap: wrap; }
 .st-body .pills.wrap button { flex: 1 1 auto; padding: 7px 10px; }
@@ -125,8 +133,8 @@
 }
 .st-foot .btn {
   width: 100%; margin: 0; padding: 11px; border: 0; border-radius: 14px;
-  background: var(--s-accent); color: #fff; font-size: 15px; font-weight: 600; cursor: pointer;
-  box-shadow: 0 5px 14px color-mix(in srgb, var(--s-accent) 28%, transparent), inset 0 -2px 0 var(--s-gold);
+  background: var(--s-accent); color: var(--s-btn-text); font-size: 15px; font-weight: 600; cursor: pointer;
+  box-shadow: 0 5px 14px color-mix(in srgb, var(--s-accent) 26%, transparent), inset 0 -2px 0 var(--s-gold);
 }
 .st-foot .btn:active { transform: translateY(1px); }
 
@@ -136,7 +144,7 @@
   margin: 16px 4px 6px; font-size: 12.5px; font-weight: 600; letter-spacing: .2px; color: var(--s-muted);
 }
 .st-body .shead:first-child { margin-top: 8px; }
-.st-body .shead::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--s-gold); }
+.st-body .shead::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--s-gold); }
 #adjList { padding: 0 14px; background: var(--s-surface); border: 1px solid var(--s-line); border-radius: 16px; }
 #adjList .setting {
   display: flex; align-items: center; justify-content: space-between; gap: 10px;
@@ -154,11 +162,11 @@
 #setModal .step b { min-width: 52px; text-align: center; direction: rtl; font-size: 14px; font-weight: 600; color: var(--s-text); font-variant-numeric: tabular-nums; }
 #setModal .fprev {
   margin: 8px 0 0; padding: 10px; text-align: center; font-size: 28px; font-weight: 700; direction: ltr;
-  background: var(--s-surface); border: 1px solid var(--s-line); border-radius: 16px; color: var(--s-accent);
+  background: var(--s-surface); border: 1px solid var(--s-line); border-radius: 16px; color: var(--s-gold);
 }
 #setModal .linkbtn {
   display: inline-flex; align-items: center; gap: 6px; margin: 7px 2px 0; padding: 7px 11px;
-  border: 0; border-radius: 10px; background: var(--s-accent-soft); color: var(--s-accent);
+  border: 0; border-radius: 10px; background: var(--s-accent-soft); color: var(--s-gold);
   font: inherit; font-size: 12.5px; font-weight: 600; text-decoration: none; cursor: pointer;
 }
 #setModal .linkbtn:active { filter: brightness(.95); }

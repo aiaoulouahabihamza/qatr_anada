@@ -1,77 +1,76 @@
 /* ==========================================================================
-   قطر الندى — hadith/style.css
-   يُحمَّل بعد ../var.css و ../style.css ويعيد استعمال أصنافهما (.header .btn .modal .setting)
+   غيث — hadith/style.css
+   يُحمَّل بعد ../var.css و ../style.css ويعيد استعمال أصنافهما
    ========================================================================== */
 /* ---------- الفهرس ---------- */
 .hindex .content { max-width: 560px; margin-inline: auto; }
 .hindex .header-top { margin-bottom: 18px; }
-.search { display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 14px; border-radius: 12px; background: rgba(255,255,255,.12); }
+.search { display: flex; align-items: center; gap: 10px; height: 46px; padding: 0 14px; border-radius: 14px; background: rgba(250,248,244,.14); border: 1px solid rgba(226,162,122,.24); }
 .search svg { width: 19px; height: 19px; stroke: var(--gold); flex-shrink: 0; }
-.search input { flex: 1; min-width: 0; height: 100%; background: none; border: 0; outline: 0; color: #fff; font: 400 14px "tajawal","almarai",sans-serif; }
-.search input::placeholder { color: rgba(255,255,255,.7); }
-.search:focus-within { background: rgba(255,255,255,.2); }
+.search input { flex: 1; min-width: 0; height: 100%; background: none; border: 0; outline: 0; color: #FAF8F4; font: 400 14px "tajawal","almarai",sans-serif; }
+.search input::placeholder { color: rgba(250,248,244,.72); }
+.search:focus-within { background: rgba(250,248,244,.2); border-color: var(--peach); }
 
-.arow { display: flex; align-items: center; gap: 14px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 12px 14px; margin-bottom: 10px; color: var(--text); text-decoration: none; }
-.arow:active { background: var(--cream); }
+.arow { display: flex; align-items: center; gap: 14px; background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 12px 14px; margin-bottom: 10px; color: var(--text); text-decoration: none; }
+.arow:active { background: var(--tint); }
 .arow:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
-.arow .icon { width: 44px; height: 44px; background: var(--tint); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font: 400 17px "amiri",serif; color: var(--accent); }
-.arow .icon svg { width: 22px; height: 22px; stroke: var(--accent); }
+.arow .icon { width: 46px; height: 46px; background: var(--surface); border-radius: 22px 22px 12px 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font: 400 17px "amiri",serif; color: var(--terracotta); }
+.arow .icon svg { width: 22px; height: 22px; stroke: var(--primary); }
 .arow .ainfo { flex: 1; min-width: 0; }
 .arow .aname { display: block; font-size: 15px; font-weight: 700; color: var(--primary); line-height: 1.5; }
 .arow .ameta { display: block; font-size: 13px; color: var(--muted); line-height: 1.6; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: "amiri", serif; }
-.arow .done { color: var(--accent); font-size: 12px; white-space: nowrap; }
-.hresume { border-color: var(--accent); background: var(--tint); }
+.arow .done { color: var(--gold-ink); font-size: 12px; font-weight: 600; white-space: nowrap; }
+.hresume { border-color: var(--terracotta); background: var(--tint-warm); }
 .hresume[hidden] { display: none; }
-.hintro { margin-bottom: 16px; }
+.hintro { margin-bottom: 14px; }
 .qempty { text-align: center; color: var(--muted); padding: 40px 0; font-size: 14px; }
 
 /* ---------- القراءة ---------- */
-body.areader { --read-bg: var(--sage); background: var(--read-bg); min-height: 100vh; }
-.abar { position: sticky; top: 0; z-index: 30; background: var(--primary); color: #fff; border-radius: 0 0 24px 24px; padding: 10px 14px 12px; }
+body.areader { --read-bg: var(--bg); background: var(--read-bg); min-height: 100vh; }
+.abar { position: sticky; top: 0; z-index: 30; color: #FAF8F4; border-radius: 0 0 24px 24px; padding: 12px 14px 12px; }
 .abar-row { display: flex; align-items: center; gap: 10px; max-width: 560px; margin: 0 auto; }
-.abtn { width: 40px; height: 40px; border-radius: 12px; background: rgba(255,255,255,.12); display: grid; place-items: center; flex-shrink: 0; }
-.abtn svg { width: 20px; height: 20px; stroke: #fff; }
+.abtn { width: 40px; height: 40px; border-radius: 12px; background: rgba(250,248,244,.12); border: 1px solid rgba(226,162,122,.24); display: grid; place-items: center; flex-shrink: 0; }
+.abtn svg { width: 20px; height: 20px; stroke: #FAF8F4; }
 .atitle { flex: 1; min-width: 0; text-align: center; }
-.atitle b { display: block; font-size: 15px; line-height: 1.5; font-weight: 700; }
+.atitle b { display: block; font-size: 15.5px; line-height: 1.5; font-weight: 700; }
 .atitle small { font-size: 12px; color: var(--gold); }
 
 .htabs { display: flex; gap: 8px; overflow-x: auto; max-width: 560px; margin: 10px auto 0; padding-bottom: 2px; scrollbar-width: none; }
 .htabs::-webkit-scrollbar { display: none; }
-.htabs button { flex-shrink: 0; height: 34px; padding: 0 14px; border-radius: 17px; background: rgba(255,255,255,.12); color: #fff; font: 700 13px "tajawal","almarai",sans-serif; white-space: nowrap; }
-.htabs button.on { background: var(--gold); color: var(--primary); }
+.htabs button { flex-shrink: 0; height: 34px; padding: 0 14px; border-radius: 17px; background: rgba(250,248,244,.12); color: #FAF8F4; font: 700 13px "tajawal","almarai",sans-serif; white-space: nowrap; }
+.htabs button.on { background: var(--peach); color: var(--deep); }
 
-.hbody { max-width: 560px; margin: 0 auto; padding: 12px 12px 16px; }
-.hcard { background: var(--paper, #fff); border: 1px solid var(--border); border-radius: 16px; padding: 14px 14px 16px; }
-.hcard.hhadith { border-color: var(--accent); }
-.hsrc { font-size: 12px; color: var(--accent); background: var(--tint); border-radius: 10px; padding: 4px 10px; margin-bottom: 10px; display: inline-block; font-family: var(--font-ui); }
+.hbody { max-width: 560px; margin: 0 auto; padding: 14px 12px 16px; }
+.hcard { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 16px 16px 18px; }
+.hcard.hhadith { border-color: color-mix(in srgb, var(--terracotta) 55%, var(--border)); }
+.hsrc { font-size: 12px; color: var(--gold-ink); background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 4px 10px; margin-bottom: 10px; display: inline-block; font-family: var(--font-ui); font-weight: 600; }
 .htxt, .htxt * { font-family: "amiri", serif; }
 .htxt { font-size: var(--hfs, 22px); line-height: 2.05; color: var(--text); text-align: justify; overflow-wrap: anywhere; }
 .hhadith .htxt { text-align: center; }
 .htxt .pb { display: block; height: .45em; }
 .htxt b { font-weight: 700; }
 .htxt .hh { display: block; font-weight: 700; color: var(--primary); font-size: 1.05em; margin: .35em 0 .1em; }
-.htxt .c-q { color: var(--accent); font-weight: 700; }
+.htxt .c-q { color: var(--terracotta); font-weight: 700; }
 .htxt .c-t { color: var(--primary); }
 .htxt .c-a { color: var(--gold-ink); }
-.htxt .c-r { color: var(--primary); font-weight: 700; }
-.htxt .c-h { color: var(--accent); }
+.htxt .c-r { color: var(--deep); font-weight: 700; }
+.htxt .c-h { color: var(--slate); }
 
 .hnav { display: flex; gap: 10px; max-width: 560px; margin: 0 auto; padding: 0 12px 28px; }
 .hnav .btn { flex: 1; margin: 0; }
 .hnav .btn:disabled { opacity: .35; }
-.hnav .ghost { background: var(--paper, #fff); color: var(--primary); border: 1px solid var(--border); }
+.hnav .ghost { background: var(--card); color: var(--primary); border: 1px solid var(--border); box-shadow: none; }
 
 .fs-pills { display: flex; gap: 6px; }
 .fs-pills button { padding: 6px 14px; border-radius: 16px; border: 1px solid var(--border); font-size: 12px; }
-.fs-pills button.active { background: var(--accent); color: #fff; border-color: var(--primary); }
+.fs-pills button.active { background: var(--deep); color: #FAF8F4; border-color: var(--deep); }
 
-/* ===== الوضع الليلي لقسم الحديث (الرمادي الفحمي المحايد) ===== */
-:root[data-theme="dark"] .htabs button { background: #121417; color: #9BA1A6; border: 1px solid #2A2F37; }
-:root[data-theme="dark"] .htabs button.on { background: #4F8A82; color: #ffffff; border-color: #4F8A82; }
-:root[data-theme="dark"] .hsrc { background: #22262D; color: #9BA1A6; border: 1px solid #2A2F37; }
-:root[data-theme="dark"] .hcard.hhadith { border-color: #4F8A82; }
-:root[data-theme="dark"] .atitle small { color: #9BA1A6; }
-:root[data-theme="dark"] .fs-pills button { background: #121417; color: #9BA1A6; border-color: #2A2F37; }
-:root[data-theme="dark"] .fs-pills button.active { background: #4F8A82; color: #ffffff; border-color: #4F8A82; }
-
-
+/* ===== الوضع الليلي لقسم الحديث (#162528 / #264348 / #E2A27A) ===== */
+:root[data-theme="dark"] .hresume { border-color: #E2A27A; background: #1E383C; }
+:root[data-theme="dark"] .htabs button { background: #1C3236; color: #9EB0AD; border: 1px solid rgba(158, 176, 173, .22); }
+:root[data-theme="dark"] .htabs button.on { background: #E2A27A; color: #162528; border-color: #E2A27A; }
+:root[data-theme="dark"] .hsrc { background: #1C3236; color: #E2A27A; border: 1px solid rgba(226, 162, 122, .25); }
+:root[data-theme="dark"] .hcard.hhadith { border-color: rgba(226, 162, 122, .5); }
+:root[data-theme="dark"] .atitle small { color: #E2A27A; }
+:root[data-theme="dark"] .fs-pills button { background: #162528; color: #9EB0AD; border-color: rgba(158, 176, 173, .24); }
+:root[data-theme="dark"] .fs-pills button.active { background: #E2A27A; color: #162528; border-color: #E2A27A; }

@@ -1,13 +1,13 @@
 /* ==========================================================================
-   قطر الندى — sw.js : خدمة العمل دون اتصال (PWA Service Worker)
+   غيث — sw.js : خدمة العمل دون اتصال (PWA Service Worker)
    Cache-First للخطوط والصور وبيانات JSON، Network-First للصفحات وجداول المواقيت الشهرية،
    Stale-While-Revalidate لملفات CSS/JS، مع حذف الكاش القديم تلقائيًا والعمل دون اتصال
    ========================================================================== */
 
 /* زِد رقم الإصدار عند تعديل صفحات HTML أو الصور أو الخطوط ليتحدث الكاش عند المستخدمين */
-const SHELL_CACHE = "qatr-shell-v30";
-const DATA_CACHE = "qatr-data-v8";
-const AUDIO_CACHE = "qatr-audio-v2";
+const SHELL_CACHE = "ghaith-v1";
+const DATA_CACHE = "ghaith-data-v1";
+const AUDIO_CACHE = "ghaith-audio-v1";
 
 /* مسار المجلد الذي يوجد فيه sw.js: "/" على نطاق رئيسي، و"/اسم-المستودع/" على GitHub Pages */
 const BASE = new URL("./", self.location).pathname;

@@ -71,7 +71,7 @@
 
   A.load().then(d => {
     cat = d.find(x => x.id === id) || d[0];
-    document.title = cat.category + " — قطر الندى";
+    document.title = cat.category + " — غيث";
     document.getElementById("barTitle").textContent = cat.category;
     listEl.innerHTML = cat.array.map(cardHTML).join("");
     applyFs(); summary();

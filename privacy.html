@@ -3,39 +3,42 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>سياسة الخصوصية - تطبيق قطر الندى</title>
+  <meta name="theme-color" content="#264348">
+  <title>سياسة الخصوصية — غيث</title>
   <style>
+    :root { --bg: #FAF8F4; --card: #EFE6D5; --ink: #264348; --muted: #5E7C80; --accent: #C8764B; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #162528; --card: #264348; --ink: #FAF8F4; --muted: #9EB0AD; --accent: #E2A27A; } }
     body {
       font-family: system-ui, -apple-system, sans-serif;
-      background-color: #F4E4BF;
-      color: #2c3534;
-      line-height: 1.8;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.85;
       margin: 0;
       padding: 20px;
     }
     .container {
       max-width: 800px;
       margin: 20px auto;
-      background: #ffffff;
+      background: var(--card);
       padding: 30px;
-      border-radius: 8px;
-      border-top: 5px solid #5C6C6B;
+      border-radius: 18px;
+      border-top: 4px solid var(--accent);
     }
-    h1 { color: #5C6C6B; font-size: 1.8rem; margin-bottom: 10px; }
-    h2 { color: #5C6C6B; font-size: 1.2rem; margin-top: 25px; }
+    h1 { color: var(--ink); font-size: 1.7rem; margin: 0 0 8px; }
+    h2 { color: var(--accent); font-size: 1.15rem; margin-top: 24px; }
     p { font-size: 1rem; }
-    .date { color: #777; font-size: 0.9rem; margin-bottom: 20px; }
+    .date { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
   </style>
 </head>
 <body>
   <div class="container">
-    <h1>سياسة الخصوصية لتطبيق قطر الندى</h1>
+    <h1>سياسة الخصوصية لتطبيق غيث</h1>
     <div class="date">آخر تحديث: ديسمبر 2026</div>
 
-    <p>نحن نحترم خصوصيتك ونلتزم بحمايتها. توضح هذه الصفحة سياسة الخصوصية الخاصة بتطبيق <strong>قطر الندى (Qatr Al-Nada)</strong>.</p>
+    <p>نحن نحترم خصوصيتك ونلتزم بحمايتها. توضح هذه الصفحة سياسة الخصوصية الخاصة بتطبيق <strong>غيث (Ghaith)</strong>.</p>
 
     <h2>1. جمع البيانات الشخصية</h2>
-    <p>تطبيق قطر الندى لا يطلب تسجيل الدخول، ولا يقوم بجمع، تخزين، أو مشاركة أي بيانات شخصية أو حساسة من المستخدمين (مثل الاسم، البريد الإلكتروني، رقم الهاتف، أو الموقع الجغرافي الدقيق).</p>
+    <p>تطبيق غيث لا يطلب تسجيل الدخول، ولا يقوم بجمع، تخزين، أو مشاركة أي بيانات شخصية أو حساسة من المستخدمين (مثل الاسم، البريد الإلكتروني، رقم الهاتف، أو الموقع الجغرافي الدقيق).</p>
 
     <h2>2. التخزين المحلي (Local Storage)</h2>
     <p>يعتمد التطبيق على التخزين المحلي في جهازك فقط لحفظ تفضيلاتك، مثل: آخر سورة أو صفحة توقفت عندها، الإشارات المرجعية، وإعدادات المظهر. هذه البيانات تبقى على جهازك ولا يتم إرسالها إلى أي خادم خارجي.</p>
@@ -50,7 +53,7 @@
     <p>قد نقوم بتحديث سياسة الخصوصية هذه مستقبلاً لتتوافق مع أي ميزات جديدة في التطبيق، وسيتم نشر أي تعديل في هذه الصفحة.</p>
 
     <h2>6. تواصل معنا</h2>
-    <p>إذا كانت لديك أي أسئلة حول سياسة الخصوصية، يمكنك التواصل عبر مستودع المشروع الرسمي على GitHub: <strong>aiaoulouahabihamza/qatr_anada</strong>.</p>
+    <p>إذا كانت لديك أي أسئلة حول سياسة الخصوصية، يمكنك التواصل عبر موقع المشروع الرسمي: <strong>https://ghaith.netlify.app/</strong>.</p>
   </div>
 </body>
 </html>
